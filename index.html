@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chicagoland Wiring & Auto Keys</title>
+  <meta name="description" content="Mobile auto key & fob programming across Chicagoland. Fast, affordable, we come to you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">🔑</div>
+        <div class="brand-text">
+          <h1>Chicagoland Wiring & Auto Keys</h1>
+          <p class="tagline">Mobile Auto Keys & Fob Programming — Serving Chicagoland</p>
+        </div>
+      </div>
+      <div class="header-cta">
+        <a class="btn btn-outline" href="tel:+13126257170">Call Office (312) 625-7170</a>
+        <a class="btn btn-primary" href="#request">Request Service</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h2>Lost your car key? Need a new fob?</h2>
+        <p>Fast, affordable, and mobile. We come to you with dealer-level equipment and get you back on the road quickly.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#request">Request Service</a>
+          <a class="btn btn-outline" href="tel:+13126257170">Call Office (312) 625-7170</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <h3>Services</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Key &amp; Fob Programming</h4>
+          <p>Smart keys, proximity fobs, and remotes for popular makes and models.</p>
+        </div>
+        <div class="card">
+          <h4>Spare Keys</h4>
+          <p>Affordable backups so you’re never stranded. (Programming only.)</p>
+        </div>
+        <div class="card">
+          <h4>Battery Swaps &amp; Shells</h4>
+          <p>Quick fixes for weak fobs: coin cells and replacement shells.</p>
+        </div>
+        <div class="card">
+          <h4>Light Electrical</h4>
+          <p>Small automotive electrical issues, checked and resolved on-site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="request" class="request">
+    <div class="container request-inner">
+      <div class="request-copy">
+        <h3>Request Service</h3>
+        <p>Enter your details and our office will confirm a time window (Emergency, 2–4 hours, or Next Day). You’ll receive a text from our office line after submission.</p>
+      </div>
+      <form id="requestForm" class="request-form" method="POST" action="https://formspree.io/f/mrbaornl">
+        <div class="grid">
+          <label class="field">
+            <span>Name*</span>
+            <input type="text" name="name" required autocomplete="name" placeholder="Full name">
+          </label>
+          <label class="field">
+            <span>Phone*</span>
+            <input type="tel" name="phone" required autocomplete="tel" placeholder="(312) 555-1234">
+          </label>
+          <label class="field">
+            <span>Make</span>
+            <input type="text" name="make" placeholder="e.g., Chevy">
+          </label>
+          <label class="field">
+            <span>Model</span>
+            <input type="text" name="model" placeholder="e.g., Malibu">
+          </label>
+          <label class="field">
+            <span>Year</span>
+            <input type="text" name="year" placeholder="e.g., 2016" inputmode="numeric">
+          </label>
+          <label class="field">
+            <span>City/Zip</span>
+            <input type="text" name="location" placeholder="e.g., Cicero or 60804">
+          </label>
+          <label class="field">
+            <span>Urgency</span>
+            <select name="urgency">
+              <option value="emergency">Emergency</option>
+              <option value="2-4h">2–4 hours</option>
+              <option value="next-day">Next Day</option>
+            </select>
+          </label>
+          <label class="field field--full">
+            <span>Notes</span>
+            <textarea name="notes" rows="3" placeholder="Gate code, parking details, special info"></textarea>
+          </label>
+        </div>
+        <input type="hidden" name="_subject" value="New Service Request — Chicagoland Auto Keys">
+        <input type="hidden" name="source" value="website">
+        <button class="btn btn-primary" type="submit">Send Request</button>
+        <p class="form-note">By submitting, you consent to receive a text from our office at (312) 625-7170.</p>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container about-inner">
+      <h3>About Us</h3>
+      <p>Chicagoland Wiring &amp; Auto Keys provides fast, affordable mobile service across Chicago and surrounding suburbs. Our techs use dealership-level tools to program keys and fobs on-site — saving you time and money.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 Office: <a href="tel:+13126257170">(312) 625-7170</a><br>
+        📱 Tech Lines: <a href="tel:+16303277557">630-327-7557</a> &middot; <a href="tel:+16302029478">630-202-9478</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Service Area</h4>
+        <p>Chicago and surrounding suburbs. Mobile service — we come to you.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <p>
+          <a href="#" aria-label="Facebook">Facebook</a> &middot;
+          <a href="#" aria-label="Instagram">Instagram</a> &middot;
+          <a href="#" aria-label="Nextdoor">Nextdoor</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
